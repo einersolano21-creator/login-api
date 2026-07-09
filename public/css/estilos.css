@@ -1,0 +1,130 @@
+/* Estilos generales de la página */
+body{
+    margin: 0;
+    padding: 0;
+    padding-top: 70px;
+    font-family: Arial, sans-serif;
+    background-color: #1f1f1f;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+/* Contenedor del login */
+.login-container{
+    background-color: #ffffff;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Título principal */
+h1{
+    color: #ff7b00;
+}
+
+/* Subtítulo */
+h2{
+    font-size: 16px;
+    color: #555;
+}
+
+/* Etiquetas */
+label{
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Cajas de texto */
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+/* Botón */
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    background-color: #ff7b00;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* Tabla de clientes */
+table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th{
+    background-color: #ff7b00;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+/* Color de las filas de la tabla */
+td{
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
+
+/* Encabezados de la tabla */
+th{
+    background-color: #ff7b00;
+    color: white;
+    padding: 10px;
+}
+#resultadoFactura{
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: black;
+    text-align: left;
+}
+#reporteSistema{
+    margin-top: 20px;
+    padding: 15px;
+    background-color: white;
+    color: black;
+    border: 1px solid #ccc;
+}
+/* Menú de navegación */
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #ff7b00;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}

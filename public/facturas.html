@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Facturación - Registrar</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>REGISTRAR</h1>
+
+        <h2>Sistema de Venta de Repuestos para Motocicletas</h2>
+
+        <hr>
+
+        <h2>Generación de Facturas</h2>
+
+        <label>Cliente</label>
+        <input type="text" id="cliente" placeholder="Nombre del cliente">
+
+        <label>Producto</label>
+        <input type="text" id="producto" placeholder="Nombre del producto">
+
+        <label>Cantidad</label>
+        <input type="number" id="cantidadFactura" placeholder="Cantidad">
+
+        <label>Precio Unitario</label>
+        <input type="number" id="precioUnitario" placeholder="Precio">
+
+        <br><br>
+
+        <button onclick="generarFactura()">
+            Generar Factura
+        </button>
+
+        <button onclick="window.print()">
+            Imprimir Factura
+        </button>
+
+        <hr>
+
+        <h2>Detalle de la Factura</h2>
+
+        <div id="resultadoFactura">
+
+            <h3>La factura aparecerá aquí...</h3>
+
+        </div>
+
+    </div>
+
+    <nav>
+
+        <a href="dashboard.html">Dashboard</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="usuarios.html">Usuarios</a>
+        <a href="inventario.html">Inventario</a>
+        <a href="facturas.html">Facturas</a>
+        <a href="historial.html">Historial</a>
+        <a href="reportes.html">Reportes</a>
+
+    </nav>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

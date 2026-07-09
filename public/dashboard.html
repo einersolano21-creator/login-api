@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - Registrar</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>🏍️ REGISTRAR</h1>
+
+        <h2>Sistema de Venta de Repuestos para Motocicletas</h2>
+
+        <hr>
+
+        <h3>Bienvenido</h3>
+
+        <p>
+            <strong>Usuario:</strong>
+            <span id="usuarioActivo">Administrador</span>
+        </p>
+
+        <p>
+            <strong>Rol:</strong>
+            <span id="rolActivo">Administrador</span>
+        </p>
+
+        <p>
+            <strong>Estado:</strong>
+            🟢 Sistema Operativo
+        </p>
+
+        <hr>
+
+        <h2>Resumen General</h2>
+
+        <table border="1" width="100%">
+
+            <tr>
+                <td><strong>👥 Clientes</strong></td>
+                <td align="center">
+                    <span id="totalClientes">0</span>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>📦 Productos</strong></td>
+                <td align="center">
+                    <span id="totalProductos">0</span>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>🧾 Facturas</strong></td>
+                <td align="center">
+                    <span id="totalFacturas">0</span>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>👤 Usuarios</strong></td>
+                <td align="center">
+                    <span id="totalUsuarios">0</span>
+                </td>
+            </tr>
+
+        </table>
+
+        <hr>
+
+        <h2>Información del Día</h2>
+
+        <p>
+            <strong>🧾 Última Factura:</strong>
+            <span id="ultimaFactura">FAC-0000</span>
+        </p>
+
+        <p>
+            <strong>👤 Último Cliente:</strong>
+            <span id="ultimoCliente">Sin registros</span>
+        </p>
+
+        <p>
+            <strong>💰 Ventas del Día:</strong>
+            <span id="ventasDia">$0</span>
+        </p>
+
+        <hr>
+
+        <h2>Módulos del Sistema</h2>
+
+        <button onclick="location.href='clientes.html'">
+            👥 Clientes
+        </button>
+
+        <button onclick="location.href='usuarios.html'">
+            👤 Usuarios
+        </button>
+
+        <button onclick="location.href='inventario.html'">
+            📦 Inventario
+        </button>
+
+        <button onclick="location.href='facturas.html'">
+            🧾 Facturación
+        </button>
+
+        <button onclick="location.href='historial.html'">
+            📄 Historial
+        </button>
+
+        <button onclick="location.href='reportes.html'">
+            📊 Reportes
+        </button>
+
+        <br><br>
+
+        <button onclick="cerrarSesion()">
+            🚪 Cerrar sesión
+        </button>
+
+    </div>
+
+    <script src="js/app.js"></script>
+<script>
+
+    if(!localStorage.getItem("usuario")){
+
+        alert("Debe iniciar sesión.");
+
+        window.location.href = "index.html";
+
+    }
+
+    cargarDashboard();
+
+</script>
+
+</body>
+
+</html>
